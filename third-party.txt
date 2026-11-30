@@ -1112,3 +1112,6 @@ Onsets and Frames Drums, E-GMD (Magenta), ONNX conversion by Silly MIDI Tools
 https://huggingface.co/thebluescreen/oaf-drums-onnx/tree/771fd5529062b9f6f0b58f01cc4b9819db046f4a
 SHA256: 23d4b05ce7e9715bdb4396823d68bc886e8a958fa9f6266c0f7132b78098b521
 Apache License 2.0. See licenses/oaf-drums/LICENSE and licenses/oaf-drums/NOTICE.md.
+
+PDF.js — Mozilla and contributors, Apache License 2.0 (licenses/pdfjs.txt).
+PDF image codecs and license notices: pdf-codecs/.
