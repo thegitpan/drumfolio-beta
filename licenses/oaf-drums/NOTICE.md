@@ -23,6 +23,10 @@ model was trained on are kept. No weights were modified or fine-tuned. The conve
 TensorFlow graph restored from the same checkpoint to within 1e-3 on the test clip. The conversion scripts are in
 `scripts/drums/` of the Silly MIDI Tools repository.
 
+Drumfolio's oaf-drums-hh-11ced24c.onnx extends the original eight columns
+with MIDI 46 (E-GMD hi-hat group). The Gather indices, output shapes and
+metadata changed. The neural network weights are unchanged.
+
 ## License
 
 Magenta's code and checkpoint are licensed under the **Apache License, Version 2.0**, Copyright The Magenta Authors.
