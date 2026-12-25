@@ -1,0 +1,1 @@
+var e=`/drumfolio-beta/assets/kick-snare-341-89ea7cc7-BvxTRXek.onnx`;export{e as default};
